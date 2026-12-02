@@ -1,910 +1,910 @@
 {
   "base": "JPY",
-  "latest_date": "2026-11-30",
-  "previous_date": "2026-11-27",
-  "generated_at_utc": "2026-12-01T02:26:21.821998+00:00",
+  "latest_date": "2026-12-01",
+  "previous_date": "2026-11-30",
+  "generated_at_utc": "2026-12-02T02:52:51.241720+00:00",
   "currency_count": 150,
   "page_count": 9,
   "currencies": [
     {
       "code": "AED",
-      "rate_jpy": 43.46880623875225,
-      "previous_rate_jpy": 43.44184890656064,
-      "change_percent": 0.06205383258340782
+      "rate_jpy": 43.53155582184941,
+      "previous_rate_jpy": 43.46880623875225,
+      "change_percent": 0.1443554321517514
     },
     {
       "code": "AFN",
-      "rate_jpy": 2.3532452349185817,
-      "previous_rate_jpy": 2.382331416765584,
-      "change_percent": -1.2209124911130826
+      "rate_jpy": 2.3570935172831446,
+      "previous_rate_jpy": 2.3532452349185817,
+      "change_percent": 0.16353086824357513
     },
     {
       "code": "ALL",
-      "rate_jpy": 1.9433456252095207,
-      "previous_rate_jpy": 1.9481778669341356,
-      "change_percent": -0.24803904236010438
+      "rate_jpy": 1.9454423742050655,
+      "previous_rate_jpy": 1.9433456252095207,
+      "change_percent": 0.10789377701759743
     },
     {
       "code": "AMD",
-      "rate_jpy": 0.44316183777998625,
-      "previous_rate_jpy": 0.44273629824739136,
-      "change_percent": 0.09611579946785959
+      "rate_jpy": 0.44379119900231606,
+      "previous_rate_jpy": 0.44316183777998625,
+      "change_percent": 0.14201611435736286
     },
     {
       "code": "AOA",
-      "rate_jpy": 0.17325872046975418,
-      "previous_rate_jpy": 0.17316990780319594,
-      "change_percent": 0.051286431739156715
+      "rate_jpy": 0.1730027591940891,
+      "previous_rate_jpy": 0.17325872046975418,
+      "change_percent": -0.14773355994497045
     },
     {
       "code": "ARS",
-      "rate_jpy": 0.0994175972977347,
-      "previous_rate_jpy": 0.09972183307451636,
-      "change_percent": -0.3050844207349547
+      "rate_jpy": 0.09927385533037464,
+      "previous_rate_jpy": 0.0994175972977347,
+      "change_percent": -0.14458402864995734
     },
     {
       "code": "AUD",
-      "rate_jpy": 105.53431640269434,
-      "previous_rate_jpy": 106.39035968595947,
-      "change_percent": -0.8046248605531283
+      "rate_jpy": 106.30372492836676,
+      "previous_rate_jpy": 105.53431640269434,
+      "change_percent": 0.7290600364875955
     },
     {
       "code": "AWG",
-      "rate_jpy": 89.18461538461538,
-      "previous_rate_jpy": 89.12965889970937,
-      "change_percent": 0.061659032003985245
+      "rate_jpy": 89.31059209178447,
+      "previous_rate_jpy": 89.18461538461538,
+      "change_percent": 0.14125385485579922
     },
     {
       "code": "AZN",
-      "rate_jpy": 93.90388768898488,
-      "previous_rate_jpy": 93.84764052182317,
-      "change_percent": 0.059934556531162884
+      "rate_jpy": 94.04055657426383,
+      "previous_rate_jpy": 93.90388768898488,
+      "change_percent": 0.14554124290530557
     },
     {
       "code": "BAM",
-      "rate_jpy": 88.91877105883435,
-      "previous_rate_jpy": 89.37893375191095,
-      "change_percent": -0.5148446885189643
+      "rate_jpy": 89.15396532418463,
+      "previous_rate_jpy": 88.91877105883435,
+      "change_percent": 0.26450462883101883
     },
     {
       "code": "BBD",
-      "rate_jpy": 79.81916651367726,
-      "previous_rate_jpy": 79.77092269781876,
-      "change_percent": 0.06047794638310924
+      "rate_jpy": 79.93490418996974,
+      "previous_rate_jpy": 79.81916651367726,
+      "change_percent": 0.14499985573346053
     },
     {
       "code": "BDT",
-      "rate_jpy": 1.2796655254089873,
-      "previous_rate_jpy": 1.2788923143554034,
-      "change_percent": 0.06045943391047548
+      "rate_jpy": 1.2815217455212518,
+      "previous_rate_jpy": 1.2796655254089873,
+      "change_percent": 0.14505510036860908
     },
     {
       "code": "BHD",
-      "rate_jpy": 424.1707317073171,
-      "previous_rate_jpy": 424.2961165048544,
-      "change_percent": -0.029551247975159668
+      "rate_jpy": 425.2926829268293,
+      "previous_rate_jpy": 424.1707317073171,
+      "change_percent": 0.2645046288310052
     },
     {
       "code": "BIF",
-      "rate_jpy": 0.05290557825149056,
-      "previous_rate_jpy": 0.05287709983883692,
-      "change_percent": 0.053857743220482354
+      "rate_jpy": 0.05297877628354355,
+      "previous_rate_jpy": 0.05290557825149056,
+      "change_percent": 0.13835598149033834
     },
     {
       "code": "BMD",
-      "rate_jpy": 159.63833302735452,
-      "previous_rate_jpy": 159.54184539563752,
-      "change_percent": 0.06047794638310924
+      "rate_jpy": 159.86980837993949,
+      "previous_rate_jpy": 159.63833302735452,
+      "change_percent": 0.14499985573346053
     },
     {
       "code": "BND",
-      "rate_jpy": 123.59462724753038,
-      "previous_rate_jpy": 123.6979903764506,
-      "change_percent": -0.08356087969227026
+      "rate_jpy": 123.798367057153,
+      "previous_rate_jpy": 123.59462724753038,
+      "change_percent": 0.16484519930998007
     },
     {
       "code": "BOB",
-      "rate_jpy": 13.414944576863443,
-      "previous_rate_jpy": 13.463493530499075,
-      "change_percent": -0.3605969990304091
+      "rate_jpy": 13.423195947714431,
+      "previous_rate_jpy": 13.414944576863443,
+      "change_percent": 0.06150879568462482
     },
     {
       "code": "BRL",
-      "rate_jpy": 28.715552399980183,
-      "previous_rate_jpy": 29.0160342595359,
-      "change_percent": -1.0355717699670337
+      "rate_jpy": 28.771078771078773,
+      "previous_rate_jpy": 28.715552399980183,
+      "change_percent": 0.19336689165913037
     },
     {
       "code": "BSD",
-      "rate_jpy": 159.63833302735452,
-      "previous_rate_jpy": 159.54184539563752,
-      "change_percent": 0.06047794638310924
+      "rate_jpy": 159.86980837993949,
+      "previous_rate_jpy": 159.63833302735452,
+      "change_percent": 0.14499985573346053
     },
     {
       "code": "BTN",
-      "rate_jpy": 1.7294238734281693,
-      "previous_rate_jpy": 1.7154380593499765,
-      "change_percent": 0.8152911148241839
+      "rate_jpy": 1.728261440551553,
+      "previous_rate_jpy": 1.7294238734281693,
+      "change_percent": -0.06721503585537823
     },
     {
       "code": "BWP",
-      "rate_jpy": 11.078904786779976,
-      "previous_rate_jpy": 11.120087530692993,
-      "change_percent": -0.37034550132224536
+      "rate_jpy": 11.09499176004225,
+      "previous_rate_jpy": 11.078904786779976,
+      "change_percent": 0.14520364216388867
     },
     {
       "code": "BZD",
-      "rate_jpy": 79.81916651367726,
-      "previous_rate_jpy": 79.77092269781876,
-      "change_percent": 0.06047794638310924
+      "rate_jpy": 79.93490418996974,
+      "previous_rate_jpy": 79.81916651367726,
+      "change_percent": 0.14499985573346053
     },
     {
       "code": "CAD",
-      "rate_jpy": 111.81046676096182,
-      "previous_rate_jpy": 112.00025627883137,
-      "change_percent": -0.1694545389227181
+      "rate_jpy": 112.13504823151126,
+      "previous_rate_jpy": 111.81046676096182,
+      "change_percent": 0.2902961412757228
     },
     {
       "code": "CDF",
-      "rate_jpy": 0.07060706403558488,
-      "previous_rate_jpy": 0.07056064328250647,
-      "change_percent": 0.06578844936624786
+      "rate_jpy": 0.07052229245781129,
+      "previous_rate_jpy": 0.07060706403558488,
+      "change_percent": -0.12006104336935276
     },
     {
       "code": "CHF",
-      "rate_jpy": 190.00327761389707,
-      "previous_rate_jpy": 190.90313421426234,
-      "change_percent": -0.4713681648386684
+      "rate_jpy": 189.67692809746546,
+      "previous_rate_jpy": 190.00327761389707,
+      "change_percent": -0.1717599404231203
     },
     {
       "code": "CLP",
-      "rate_jpy": 0.1545674316085109,
-      "previous_rate_jpy": 0.15352390989329467,
-      "change_percent": 0.6797128316635036
+      "rate_jpy": 0.15452990544049486,
+      "previous_rate_jpy": 0.1545674316085109,
+      "change_percent": -0.024278185660160226
     },
     {
       "code": "CNY",
-      "rate_jpy": 23.99685395739044,
-      "previous_rate_jpy": 23.97547728768927,
-      "change_percent": 0.08916055953616225
+      "rate_jpy": 23.987838934668666,
+      "previous_rate_jpy": 23.99685395739044,
+      "change_percent": -0.0375675192163941
     },
     {
       "code": "COP",
-      "rate_jpy": 0.04575098060364671,
-      "previous_rate_jpy": 0.04509259187605921,
-      "change_percent": 1.460081801013206
+      "rate_jpy": 0.04566082104110967,
+      "previous_rate_jpy": 0.04575098060364671,
+      "change_percent": -0.19706585814656327
     },
     {
       "code": "CRC",
-      "rate_jpy": 0.3601622562961088,
-      "previous_rate_jpy": 0.3596525066736618,
-      "change_percent": 0.14173392732935242
+      "rate_jpy": 0.36128766512485216,
+      "previous_rate_jpy": 0.3601622562961088,
+      "change_percent": 0.31247272835221435
     },
     {
       "code": "CUP",
-      "rate_jpy": 6.6515972094731035,
-      "previous_rate_jpy": 6.647576891484896,
-      "change_percent": 0.060477946383104796
+      "rate_jpy": 6.661242015830812,
+      "previous_rate_jpy": 6.6515972094731035,
+      "change_percent": 0.1449998557334828
     },
     {
       "code": "CVE",
-      "rate_jpy": 1.5772003809005577,
-      "previous_rate_jpy": 1.5853625357094272,
-      "change_percent": -0.5148446885189611
+      "rate_jpy": 1.58137214891398,
+      "previous_rate_jpy": 1.5772003809005577,
+      "change_percent": 0.2645046288310127
     },
     {
       "code": "CZK",
-      "rate_jpy": 7.124831004957188,
-      "previous_rate_jpy": 7.154082259054635,
-      "change_percent": -0.40887500364460166
+      "rate_jpy": 7.158927618343803,
+      "previous_rate_jpy": 7.124831004957188,
+      "change_percent": 0.4785603105939221
     },
     {
       "code": "DJF",
-      "rate_jpy": 0.8982536968839258,
-      "previous_rate_jpy": 0.897709123962019,
-      "change_percent": 0.0606625138779178
+      "rate_jpy": 0.8995563351217499,
+      "previous_rate_jpy": 0.8982536968839258,
+      "change_percent": 0.14501896761940092
     },
     {
       "code": "DKK",
-      "rate_jpy": 23.269910083493897,
-      "previous_rate_jpy": 23.390021006997873,
-      "change_percent": -0.5135135341179936
+      "rate_jpy": 23.331147891941075,
+      "previous_rate_jpy": 23.269910083493897,
+      "change_percent": 0.2631630643498525
     },
     {
       "code": "DOP",
-      "rate_jpy": 2.6224401012725416,
-      "previous_rate_jpy": 2.6310996855805024,
-      "change_percent": -0.32912414362021036
+      "rate_jpy": 2.599464513589906,
+      "previous_rate_jpy": 2.6224401012725416,
+      "change_percent": -0.876114869944473
     },
     {
       "code": "DZD",
-      "rate_jpy": 1.163701817719503,
-      "previous_rate_jpy": 1.1632208995149087,
-      "change_percent": 0.04134366952957503
+      "rate_jpy": 1.164036563979287,
+      "previous_rate_jpy": 1.163701817719503,
+      "change_percent": 0.028765638644425422
     },
     {
       "code": "EGP",
-      "rate_jpy": 2.9198783761775804,
-      "previous_rate_jpy": 2.9102744458225467,
-      "change_percent": 0.330000848161222
+      "rate_jpy": 2.943236733322868,
+      "previous_rate_jpy": 2.9198783761775804,
+      "change_percent": 0.7999770584919375
     },
     {
       "code": "ERN",
-      "rate_jpy": 10.37958818263205,
-      "previous_rate_jpy": 10.373311021309169,
-      "change_percent": 0.06051261077573407
+      "rate_jpy": 10.3946348733234,
+      "previous_rate_jpy": 10.37958818263205,
+      "change_percent": 0.144964235830923
     },
     {
       "code": "ETB",
-      "rate_jpy": 0.9769280721188739,
-      "previous_rate_jpy": 0.9789865940271794,
-      "change_percent": -0.2102706942939319
+      "rate_jpy": 0.9782597109261348,
+      "previous_rate_jpy": 0.9769280721188739,
+      "change_percent": 0.13630878723473852
     },
     {
       "code": "EUR",
-      "rate_jpy": 173.91,
-      "previous_rate_jpy": 174.81,
-      "change_percent": -0.5148446885189667
+      "rate_jpy": 174.37,
+      "previous_rate_jpy": 173.91,
+      "change_percent": 0.2645046288310091
     },
     {
       "code": "FJD",
-      "rate_jpy": 69.17110810595815,
-      "previous_rate_jpy": 69.06483347161314,
-      "change_percent": 0.1538766243296506
+      "rate_jpy": 69.0164258856125,
+      "previous_rate_jpy": 69.17110810595815,
+      "change_percent": -0.2236225854712378
     },
     {
       "code": "FKP",
-      "rate_jpy": 208.300395256917,
-      "previous_rate_jpy": 209.34326499329373,
-      "change_percent": -0.4981625448567156
+      "rate_jpy": 208.718863339837,
+      "previous_rate_jpy": 208.300395256917,
+      "change_percent": 0.20089644208492696
     },
     {
       "code": "GBP",
-      "rate_jpy": 208.300395256917,
-      "previous_rate_jpy": 209.34326499329373,
-      "change_percent": -0.4981625448567156
+      "rate_jpy": 208.718863339837,
+      "previous_rate_jpy": 208.300395256917,
+      "change_percent": 0.20089644208492696
     },
     {
       "code": "GEL",
-      "rate_jpy": 61.64179633502286,
-      "previous_rate_jpy": 61.594024171100386,
-      "change_percent": 0.07755973824630934
+      "rate_jpy": 61.734820322180916,
+      "previous_rate_jpy": 61.64179633502286,
+      "change_percent": 0.15091057154218945
     },
     {
       "code": "GHS",
-      "rate_jpy": 13.495309117151793,
-      "previous_rate_jpy": 13.474286242831598,
-      "change_percent": 0.1560221739491361
+      "rate_jpy": 13.44275438853469,
+      "previous_rate_jpy": 13.495309117151793,
+      "change_percent": -0.3894296022483038
     },
     {
       "code": "GIP",
-      "rate_jpy": 208.300395256917,
-      "previous_rate_jpy": 209.34326499329373,
-      "change_percent": -0.4981625448567156
+      "rate_jpy": 208.718863339837,
+      "previous_rate_jpy": 208.300395256917,
+      "change_percent": 0.20089644208492696
     },
     {
       "code": "GMD",
-      "rate_jpy": 2.2202221371122177,
-      "previous_rate_jpy": 2.2069183183941425,
-      "change_percent": 0.6028233400027084
+      "rate_jpy": 2.187006145741879,
+      "previous_rate_jpy": 2.2202221371122177,
+      "change_percent": -1.496066128479471
     },
     {
       "code": "GNF",
-      "rate_jpy": 0.0180473662888211,
-      "previous_rate_jpy": 0.018032008780632058,
-      "change_percent": 0.08516803854675797
+      "rate_jpy": 0.018076235707727806,
+      "previous_rate_jpy": 0.0180473662888211,
+      "change_percent": 0.1599647197529734
     },
     {
       "code": "GTQ",
-      "rate_jpy": 20.868031390242145,
-      "previous_rate_jpy": 20.863618461097783,
-      "change_percent": 0.02115131252323313
+      "rate_jpy": 20.90516724613356,
+      "previous_rate_jpy": 20.868031390242145,
+      "change_percent": 0.17795572182615435
     },
     {
       "code": "GYD",
-      "rate_jpy": 0.7630164927565863,
-      "previous_rate_jpy": 0.7625552690078276,
-      "change_percent": 0.06048397637575741
+      "rate_jpy": 0.76412281881871,
+      "previous_rate_jpy": 0.7630164927565863,
+      "change_percent": 0.14499372852699532
     },
     {
       "code": "HKD",
-      "rate_jpy": 20.381829688488853,
-      "previous_rate_jpy": 20.38030172313288,
-      "change_percent": 0.007497265628005859
+      "rate_jpy": 20.397491986992023,
+      "previous_rate_jpy": 20.381829688488853,
+      "change_percent": 0.07684441849700693
     },
     {
       "code": "HNL",
-      "rate_jpy": 5.9287769489861315,
-      "previous_rate_jpy": 5.925240487279087,
-      "change_percent": 0.05968469490203847
+      "rate_jpy": 5.9368084164652215,
+      "previous_rate_jpy": 5.9287769489861315,
+      "change_percent": 0.1354658397203398
     },
     {
       "code": "HTG",
-      "rate_jpy": 1.2208794178867155,
-      "previous_rate_jpy": 1.219410963328383,
-      "change_percent": 0.12042327012743984
+      "rate_jpy": 1.2218673401173588,
+      "previous_rate_jpy": 1.2208794178867155,
+      "change_percent": 0.08091890289651235
     },
     {
       "code": "HUF",
-      "rate_jpy": 0.47047206817259574,
-      "previous_rate_jpy": 0.47280447894409433,
-      "change_percent": -0.4933140178171588
+      "rate_jpy": 0.4731244064577398,
+      "previous_rate_jpy": 0.47047206817259574,
+      "change_percent": 0.5637610529029374
     },
     {
       "code": "IDR",
-      "rate_jpy": 0.008678685047720042,
-      "previous_rate_jpy": 0.008681108198261593,
-      "change_percent": -0.027912917178435224
+      "rate_jpy": 0.008707150229675617,
+      "previous_rate_jpy": 0.008678685047720042,
+      "change_percent": 0.32798957214208063
     },
     {
       "code": "ILS",
-      "rate_jpy": 48.21591948764867,
-      "previous_rate_jpy": 48.208819392736,
-      "change_percent": 0.014727792553539579
+      "rate_jpy": 49.28908612940611,
+      "previous_rate_jpy": 48.21591948764867,
+      "change_percent": 2.2257516877436068
     },
     {
       "code": "INR",
-      "rate_jpy": 1.7294238734281693,
-      "previous_rate_jpy": 1.7154380593499765,
-      "change_percent": 0.8152911148241839
+      "rate_jpy": 1.728261440551553,
+      "previous_rate_jpy": 1.7294238734281693,
+      "change_percent": -0.06721503585537823
     },
     {
       "code": "IQD",
-      "rate_jpy": 0.10530235599716627,
-      "previous_rate_jpy": 0.105238696969022,
-      "change_percent": 0.060490133361315666
+      "rate_jpy": 0.10545503147563866,
+      "previous_rate_jpy": 0.10530235599716627,
+      "change_percent": 0.14498771373785804
     },
     {
       "code": "ISK",
-      "rate_jpy": 1.2675655976676385,
-      "previous_rate_jpy": 1.274125364431487,
-      "change_percent": -0.5148446885189634
+      "rate_jpy": 1.2709183673469389,
+      "previous_rate_jpy": 1.2675655976676385,
+      "change_percent": 0.26450462883100645
     },
     {
       "code": "JMD",
-      "rate_jpy": 1.0088769101716095,
-      "previous_rate_jpy": 1.0106721568232946,
-      "change_percent": -0.17762898082874043
+      "rate_jpy": 1.0120620946556946,
+      "previous_rate_jpy": 1.0088769101716095,
+      "change_percent": 0.31571586701724735
     },
     {
       "code": "JOD",
-      "rate_jpy": 225.15535991714137,
-      "previous_rate_jpy": 225.00965375209165,
-      "change_percent": 0.06475551720560888
+      "rate_jpy": 225.48816759343077,
+      "previous_rate_jpy": 225.15535991714137,
+      "change_percent": 0.14781245998846354
     },
     {
       "code": "KES",
-      "rate_jpy": 1.2263687257992975,
-      "previous_rate_jpy": 1.225036405606814,
-      "change_percent": 0.10875759988729239
+      "rate_jpy": 1.228325379074723,
+      "previous_rate_jpy": 1.2263687257992975,
+      "change_percent": 0.1595485300842399
     },
     {
       "code": "KGS",
-      "rate_jpy": 1.8254817987152034,
-      "previous_rate_jpy": 1.8243772112002838,
-      "change_percent": 0.060546004857891925
+      "rate_jpy": 1.8281342064595405,
+      "previous_rate_jpy": 1.8254817987152034,
+      "change_percent": 0.14529905180122074
     },
     {
       "code": "KHR",
-      "rate_jpy": 0.03919990803540637,
-      "previous_rate_jpy": 0.03920728657586109,
-      "change_percent": -0.01881930911092635
+      "rate_jpy": 0.039244061739009094,
+      "previous_rate_jpy": 0.03919990803540637,
+      "change_percent": 0.11263726323756192
     },
     {
       "code": "KMF",
-      "rate_jpy": 0.3534987811701072,
-      "previous_rate_jpy": 0.3553281693769561,
-      "change_percent": -0.5148446885189606
+      "rate_jpy": 0.3544338018091633,
+      "previous_rate_jpy": 0.3534987811701072,
+      "change_percent": 0.2645046288309982
     },
     {
       "code": "KRW",
-      "rate_jpy": 0.11994868505452214,
-      "previous_rate_jpy": 0.11951594708235053,
-      "change_percent": 0.36207550769224
+      "rate_jpy": 0.12043374658977105,
+      "previous_rate_jpy": 0.11994868505452214,
+      "change_percent": 0.40439087350430486
     },
     {
       "code": "KWD",
-      "rate_jpy": 513.3116883116883,
-      "previous_rate_jpy": 513.090695626651,
-      "change_percent": 0.043070881409636
+      "rate_jpy": 513.7595757218621,
+      "previous_rate_jpy": 513.3116883116883,
+      "change_percent": 0.08725447332925067
     },
     {
       "code": "KYD",
-      "rate_jpy": 194.68263741184373,
-      "previous_rate_jpy": 194.55759599332222,
-      "change_percent": 0.0642696153203891
+      "rate_jpy": 194.95751341681574,
+      "previous_rate_jpy": 194.68263741184373,
+      "change_percent": 0.1411918436211263
     },
     {
       "code": "KZT",
-      "rate_jpy": 0.34866376631448104,
-      "previous_rate_jpy": 0.3485603764555751,
-      "change_percent": 0.029661965584643252
+      "rate_jpy": 0.35050655302725736,
+      "previous_rate_jpy": 0.34866376631448104,
+      "change_percent": 0.5285283103132092
     },
     {
       "code": "LAK",
-      "rate_jpy": 0.007100396031519209,
-      "previous_rate_jpy": 0.007101190234390868,
-      "change_percent": -0.011184081054645564
+      "rate_jpy": 0.007103805100627394,
+      "previous_rate_jpy": 0.007100396031519209,
+      "change_percent": 0.04801237977503726
     },
     {
       "code": "LBP",
-      "rate_jpy": 0.0017836685254453016,
-      "previous_rate_jpy": 0.0017825904513479051,
-      "change_percent": 0.060477946383101
+      "rate_jpy": 0.0017862548422339609,
+      "previous_rate_jpy": 0.0017836685254453016,
+      "change_percent": 0.14499985573348548
     },
     {
       "code": "LKR",
-      "rate_jpy": 0.4792637344981978,
-      "previous_rate_jpy": 0.47912998480466434,
-      "change_percent": 0.027915116518536696
+      "rate_jpy": 0.4799840565025219,
+      "previous_rate_jpy": 0.4792637344981978,
+      "change_percent": 0.15029762372450084
     },
     {
       "code": "LRD",
-      "rate_jpy": 0.9731076271248085,
-      "previous_rate_jpy": 0.9713355711298687,
-      "change_percent": 0.18243499441480518
+      "rate_jpy": 0.974518985990556,
+      "previous_rate_jpy": 0.9731076271248085,
+      "change_percent": 0.14503625564189368
     },
     {
       "code": "LSL",
-      "rate_jpy": 9.147813645712242,
-      "previous_rate_jpy": 9.202996593822553,
-      "change_percent": -0.5996193473259755
+      "rate_jpy": 9.219243194086827,
+      "previous_rate_jpy": 9.147813645712242,
+      "change_percent": 0.7808373797389878
     },
     {
       "code": "LYD",
-      "rate_jpy": 24.636634084147897,
-      "previous_rate_jpy": 24.625288781202457,
-      "change_percent": 0.04607175593449341
+      "rate_jpy": 24.66755319148936,
+      "previous_rate_jpy": 24.636634084147897,
+      "change_percent": 0.12550053402529934
     },
     {
       "code": "MAD",
-      "rate_jpy": 15.882191780821918,
-      "previous_rate_jpy": 15.920765027322403,
-      "change_percent": -0.2422826191724323
+      "rate_jpy": 15.870574315099663,
+      "previous_rate_jpy": 15.882191780821918,
+      "change_percent": -0.07314774863934766
     },
     {
       "code": "MDL",
-      "rate_jpy": 8.690155554334085,
-      "previous_rate_jpy": 8.697664004776476,
-      "change_percent": -0.08632720737737362
+      "rate_jpy": 8.675297020836236,
+      "previous_rate_jpy": 8.690155554334085,
+      "change_percent": -0.17098121437467656
     },
     {
       "code": "MGA",
-      "rate_jpy": 0.03482309124767225,
-      "previous_rate_jpy": 0.034802049779214736,
-      "change_percent": 0.06046042859832387
+      "rate_jpy": 0.034873581517021794,
+      "previous_rate_jpy": 0.03482309124767225,
+      "change_percent": 0.1449907734797035
     },
     {
       "code": "MKD",
-      "rate_jpy": 2.8326780054141922,
-      "previous_rate_jpy": 2.8427579679671378,
-      "change_percent": -0.354583916975307
+      "rate_jpy": 2.8275650703202153,
+      "previous_rate_jpy": 2.8326780054141922,
+      "change_percent": -0.18049828057422687
     },
     {
       "code": "MMK",
-      "rate_jpy": 0.0760195829872798,
-      "previous_rate_jpy": 0.07597131681877445,
-      "change_percent": 0.06353209411979799
+      "rate_jpy": 0.07612748308229644,
+      "previous_rate_jpy": 0.0760195829872798,
+      "change_percent": 0.14193723613913553
     },
     {
       "code": "MNT",
-      "rate_jpy": 0.04421433184011552,
-      "previous_rate_jpy": 0.04420310010873139,
-      "change_percent": 0.025409374809699504
+      "rate_jpy": 0.04426836729771791,
+      "previous_rate_jpy": 0.04421433184011552,
+      "change_percent": 0.1222125391327552
     },
     {
       "code": "MOP",
-      "rate_jpy": 19.788134628951138,
-      "previous_rate_jpy": 19.786749974532242,
-      "change_percent": 0.006997887074319921
+      "rate_jpy": 19.803295817196855,
+      "previous_rate_jpy": 19.788134628951138,
+      "change_percent": 0.07661757174188169
     },
     {
       "code": "MRU",
-      "rate_jpy": 3.927152018787824,
-      "previous_rate_jpy": 3.9247867085765606,
-      "change_percent": 0.060265955500072646
+      "rate_jpy": 3.920276984644439,
+      "previous_rate_jpy": 3.927152018787824,
+      "change_percent": -0.17506412052536377
     },
     {
       "code": "MUR",
-      "rate_jpy": 3.4003124431765968,
-      "previous_rate_jpy": 3.4040721902432565,
-      "change_percent": -0.11044851156317692
+      "rate_jpy": 3.3912248628884827,
+      "previous_rate_jpy": 3.4003124431765968,
+      "change_percent": -0.26725721356430376
     },
     {
       "code": "MVR",
-      "rate_jpy": 10.352710063398517,
-      "previous_rate_jpy": 10.346419503187201,
-      "change_percent": 0.0607993925761242
+      "rate_jpy": 10.367688154781016,
+      "previous_rate_jpy": 10.352710063398517,
+      "change_percent": 0.1446779760157038
     },
     {
       "code": "MWK",
-      "rate_jpy": 0.09206230846489924,
-      "previous_rate_jpy": 0.09208045896849237,
-      "change_percent": -0.01971156942141722
+      "rate_jpy": 0.09225870765957855,
+      "previous_rate_jpy": 0.09206230846489924,
+      "change_percent": 0.21333290241597158
     },
     {
       "code": "MXN",
-      "rate_jpy": 8.104027549313363,
-      "previous_rate_jpy": 8.176562485383126,
-      "change_percent": -0.8871079527543584
+      "rate_jpy": 8.164153946998782,
+      "previous_rate_jpy": 8.104027549313363,
+      "change_percent": 0.7419322962508136
     },
     {
       "code": "MYR",
-      "rate_jpy": 38.69998664827095,
-      "previous_rate_jpy": 38.70046491033872,
-      "change_percent": -0.0012358044506027232
+      "rate_jpy": 38.68098227556068,
+      "previous_rate_jpy": 38.69998664827095,
+      "change_percent": -0.049106923170268144
     },
     {
       "code": "MZN",
-      "rate_jpy": 2.5005032350826744,
-      "previous_rate_jpy": 2.499428081212468,
-      "change_percent": 0.04301599547065016
+      "rate_jpy": 2.505676102888346,
+      "previous_rate_jpy": 2.5005032350826744,
+      "change_percent": 0.2068730699122927
     },
     {
       "code": "NAD",
-      "rate_jpy": 9.147813645712242,
-      "previous_rate_jpy": 9.202996593822553,
-      "change_percent": -0.5996193473259755
+      "rate_jpy": 9.219243194086827,
+      "previous_rate_jpy": 9.147813645712242,
+      "change_percent": 0.7808373797389878
     },
     {
       "code": "NGN",
-      "rate_jpy": 0.11674162583070416,
-      "previous_rate_jpy": 0.11495280069962006,
-      "change_percent": 1.5561387980084318
+      "rate_jpy": 0.11573949619434305,
+      "previous_rate_jpy": 0.11674162583070416,
+      "change_percent": -0.8584167208827218
     },
     {
       "code": "NIO",
-      "rate_jpy": 4.329285596929097,
-      "previous_rate_jpy": 4.334092830561045,
-      "change_percent": -0.11091672051993688
+      "rate_jpy": 4.336979609704169,
+      "previous_rate_jpy": 4.329285596929097,
+      "change_percent": 0.17772014811242845
     },
     {
       "code": "NOK",
-      "rate_jpy": 16.23279040462967,
-      "previous_rate_jpy": 16.36031820308844,
-      "change_percent": -0.7794946093083565
+      "rate_jpy": 16.31715373889934,
+      "previous_rate_jpy": 16.23279040462967,
+      "change_percent": 0.5197093793905382
     },
     {
       "code": "NPR",
-      "rate_jpy": 1.080889920892606,
-      "previous_rate_jpy": 1.0721487870937352,
-      "change_percent": 0.81529111482421
+      "rate_jpy": 1.0801632665197705,
+      "previous_rate_jpy": 1.080889920892606,
+      "change_percent": -0.06722741685253222
     },
     {
       "code": "NZD",
-      "rate_jpy": 86.65171898355754,
-      "previous_rate_jpy": 87.44872436218108,
-      "change_percent": -0.9113973753609365
+      "rate_jpy": 87.02400558965914,
+      "previous_rate_jpy": 86.65171898355754,
+      "change_percent": 0.42963556922885626
     },
     {
       "code": "OMR",
-      "rate_jpy": 415.1587491047983,
-      "previous_rate_jpy": 414.92997863755045,
-      "change_percent": 0.05513471646445598
+      "rate_jpy": 415.76061039580355,
+      "previous_rate_jpy": 415.1587491047983,
+      "change_percent": 0.1449713615100368
     },
     {
       "code": "PAB",
-      "rate_jpy": 159.63833302735452,
-      "previous_rate_jpy": 159.54184539563752,
-      "change_percent": 0.06047794638310924
+      "rate_jpy": 159.86980837993949,
+      "previous_rate_jpy": 159.63833302735452,
+      "change_percent": 0.14499985573346053
     },
     {
       "code": "PEN",
-      "rate_jpy": 45.91683168316831,
-      "previous_rate_jpy": 45.9832702020202,
-      "change_percent": -0.1444841103296963
+      "rate_jpy": 45.96425558835934,
+      "previous_rate_jpy": 45.91683168316831,
+      "change_percent": 0.10328218096201053
     },
     {
       "code": "PGK",
-      "rate_jpy": 35.120562219798856,
-      "previous_rate_jpy": 35.258879767643556,
-      "change_percent": -0.39229138519491935
+      "rate_jpy": 35.28328611898017,
+      "previous_rate_jpy": 35.120562219798856,
+      "change_percent": 0.4633294255454199
     },
     {
       "code": "PHP",
-      "rate_jpy": 2.504067616017048,
-      "previous_rate_jpy": 2.5034370166695306,
-      "change_percent": 0.02518934342340466
+      "rate_jpy": 2.5072253296331977,
+      "previous_rate_jpy": 2.504067616017048,
+      "change_percent": 0.1261033686131934
     },
     {
       "code": "PKR",
-      "rate_jpy": 0.5772827248036722,
-      "previous_rate_jpy": 0.5768832858289863,
-      "change_percent": 0.06924086457312842
+      "rate_jpy": 0.5781642448005173,
+      "previous_rate_jpy": 0.5772827248036722,
+      "change_percent": 0.15270160685043105
     },
     {
       "code": "PLN",
-      "rate_jpy": 38.871256146624944,
-      "previous_rate_jpy": 39.126639509378215,
-      "change_percent": -0.6527096779984353
+      "rate_jpy": 39.2504220596511,
+      "previous_rate_jpy": 38.871256146624944,
+      "change_percent": 0.9754403397613847
     },
     {
       "code": "PYG",
-      "rate_jpy": 0.02493894683104297,
-      "previous_rate_jpy": 0.02479468958767712,
-      "change_percent": 0.5818070149889897
+      "rate_jpy": 0.025145505621218155,
+      "previous_rate_jpy": 0.02493894683104297,
+      "change_percent": 0.8282578714112695
     },
     {
       "code": "QAR",
-      "rate_jpy": 43.85686185504615,
-      "previous_rate_jpy": 43.83070481157385,
-      "change_percent": 0.05967744206884975
+      "rate_jpy": 43.92080804009975,
+      "previous_rate_jpy": 43.85686185504615,
+      "change_percent": 0.14580656788658186
     },
     {
       "code": "RON",
-      "rate_jpy": 32.53999438675274,
-      "previous_rate_jpy": 32.7132885453899,
-      "change_percent": -0.5297362825407038
+      "rate_jpy": 32.63522365712147,
+      "previous_rate_jpy": 32.53999438675274,
+      "change_percent": 0.2926530018318071
     },
     {
       "code": "RSD",
-      "rate_jpy": 1.4824987405026224,
-      "previous_rate_jpy": 1.4872282645685584,
-      "change_percent": -0.31800929141889245
+      "rate_jpy": 1.4802207130730052,
+      "previous_rate_jpy": 1.4824987405026224,
+      "change_percent": -0.1536613399647753
     },
     {
       "code": "RWF",
-      "rate_jpy": 0.10802341072474758,
-      "previous_rate_jpy": 0.10804209321434963,
-      "change_percent": -0.017291861945862522
+      "rate_jpy": 0.10827419917795561,
+      "previous_rate_jpy": 0.10802341072474758,
+      "change_percent": 0.23216120609916474
     },
     {
       "code": "SAR",
-      "rate_jpy": 42.5697011235405,
-      "previous_rate_jpy": 42.54423324977488,
-      "change_percent": 0.05986210543765157
+      "rate_jpy": 42.63220948143078,
+      "previous_rate_jpy": 42.5697011235405,
+      "change_percent": 0.14683767149051932
     },
     {
       "code": "SBD",
-      "rate_jpy": 19.539790793568756,
-      "previous_rate_jpy": 19.512004554028866,
-      "change_percent": 0.14240586846394407
+      "rate_jpy": 19.552151779507074,
+      "previous_rate_jpy": 19.539790793568756,
+      "change_percent": 0.06326058486965548
     },
     {
       "code": "SCR",
-      "rate_jpy": 11.014979257054184,
-      "previous_rate_jpy": 10.917027840575548,
-      "change_percent": 0.8972351990766066
+      "rate_jpy": 10.97204918135941,
+      "previous_rate_jpy": 11.014979257054184,
+      "change_percent": -0.389742683058453
     },
     {
       "code": "SDG",
-      "rate_jpy": 0.2659881986950656,
-      "previous_rate_jpy": 0.265806241679775,
-      "change_percent": 0.06845475641983671
+      "rate_jpy": 0.26635265048153356,
+      "previous_rate_jpy": 0.2659881986950656,
+      "change_percent": 0.13701802871553306
     },
     {
       "code": "SEK",
-      "rate_jpy": 15.483440170940172,
-      "previous_rate_jpy": 15.596895074946467,
-      "change_percent": -0.727419806705881
+      "rate_jpy": 15.574312254376563,
+      "previous_rate_jpy": 15.483440170940172,
+      "change_percent": 0.5868985343899407
     },
     {
       "code": "SGD",
-      "rate_jpy": 123.59462724753038,
-      "previous_rate_jpy": 123.6979903764506,
-      "change_percent": -0.08356087969227026
+      "rate_jpy": 123.798367057153,
+      "previous_rate_jpy": 123.59462724753038,
+      "change_percent": 0.16484519930998007
     },
     {
       "code": "SHP",
-      "rate_jpy": 208.300395256917,
-      "previous_rate_jpy": 209.34326499329373,
-      "change_percent": -0.4981625448567156
+      "rate_jpy": 208.718863339837,
+      "previous_rate_jpy": 208.300395256917,
+      "change_percent": 0.20089644208492696
     },
     {
       "code": "SLE",
-      "rate_jpy": 6.857839135938295,
-      "previous_rate_jpy": 6.851425077603237,
-      "change_percent": 0.0936164120954206
+      "rate_jpy": 6.871697057351498,
+      "previous_rate_jpy": 6.857839135938295,
+      "change_percent": 0.20207416853191104
     },
     {
       "code": "SOS",
-      "rate_jpy": 0.2791318935514128,
-      "previous_rate_jpy": 0.27916331173507963,
-      "change_percent": -0.011254409998053215
+      "rate_jpy": 0.27971271898023325,
+      "previous_rate_jpy": 0.2791318935514128,
+      "change_percent": 0.2080827889033216
     },
     {
       "code": "SRD",
-      "rate_jpy": 4.285819902410172,
-      "previous_rate_jpy": 4.2831940803175454,
-      "change_percent": 0.06130523257615937
+      "rate_jpy": 4.290494820501464,
+      "previous_rate_jpy": 4.285819902410172,
+      "change_percent": 0.10907873400519039
     },
     {
       "code": "SSP",
-      "rate_jpy": 0.026369834110680643,
-      "previous_rate_jpy": 0.026808589066457174,
-      "change_percent": -1.636620840764422
+      "rate_jpy": 0.026402600885584146,
+      "previous_rate_jpy": 0.026369834110680643,
+      "change_percent": 0.1242585553097238
     },
     {
       "code": "STN",
-      "rate_jpy": 7.098367346938775,
-      "previous_rate_jpy": 7.135102040816327,
-      "change_percent": -0.5148446885189758
+      "rate_jpy": 7.117142857142857,
+      "previous_rate_jpy": 7.098367346938775,
+      "change_percent": 0.264504628831014
     },
     {
       "code": "SVC",
-      "rate_jpy": 18.244285219726613,
-      "previous_rate_jpy": 18.233306214406408,
-      "change_percent": 0.0602140127034711
+      "rate_jpy": 18.270883104908002,
+      "previous_rate_jpy": 18.244285219726613,
+      "change_percent": 0.1457874883069108
     },
     {
       "code": "SYP",
-      "rate_jpy": 1.1869021042925985,
-      "previous_rate_jpy": 1.186184321684557,
-      "change_percent": 0.060511894730003214
+      "rate_jpy": 1.18862270550896,
+      "previous_rate_jpy": 1.1869021042925985,
+      "change_percent": 0.1449657229639017
     },
     {
       "code": "SZL",
-      "rate_jpy": 9.147813645712242,
-      "previous_rate_jpy": 9.202996593822553,
-      "change_percent": -0.5996193473259755
+      "rate_jpy": 9.219243194086827,
+      "previous_rate_jpy": 9.147813645712242,
+      "change_percent": 0.7808373797389878
     },
     {
       "code": "THB",
-      "rate_jpy": 4.709817197020989,
-      "previous_rate_jpy": 4.702100761223337,
-      "change_percent": 0.16410613445986652
+      "rate_jpy": 4.724962063732928,
+      "previous_rate_jpy": 4.709817197020989,
+      "change_percent": 0.32155954421157207
     },
     {
       "code": "TJS",
-      "rate_jpy": 17.199738903394255,
-      "previous_rate_jpy": 17.20977396235331,
-      "change_percent": -0.058310231040841314
+      "rate_jpy": 17.193030891647524,
+      "previous_rate_jpy": 17.199738903394255,
+      "change_percent": -0.03900066032634669
     },
     {
       "code": "TMT",
-      "rate_jpy": 45.610952293529856,
-      "previous_rate_jpy": 45.58279009126467,
-      "change_percent": 0.06178253285680918
+      "rate_jpy": 45.676489849377866,
+      "previous_rate_jpy": 45.610952293529856,
+      "change_percent": 0.1436881988918856
     },
     {
       "code": "TND",
-      "rate_jpy": 51.94909938166502,
-      "previous_rate_jpy": 51.95565594721513,
-      "change_percent": -0.01261954147353523
+      "rate_jpy": 51.91901146345095,
+      "previous_rate_jpy": 51.94909938166502,
+      "change_percent": -0.05791807475432601
     },
     {
       "code": "TOP",
-      "rate_jpy": 65.73804573804573,
-      "previous_rate_jpy": 66.06575963718821,
-      "change_percent": -0.4960419753623956
+      "rate_jpy": 65.56249060009024,
+      "previous_rate_jpy": 65.73804573804573,
+      "change_percent": -0.267052565960114
     },
     {
       "code": "TRY",
-      "rate_jpy": 3.141698912843191,
-      "previous_rate_jpy": 3.141386659574392,
-      "change_percent": 0.009939982009144383
+      "rate_jpy": 3.1449864547523796,
+      "previous_rate_jpy": 3.141698912843191,
+      "change_percent": 0.1046421697429075
     },
     {
       "code": "TTD",
-      "rate_jpy": 23.628755044089075,
-      "previous_rate_jpy": 23.59268506646872,
-      "change_percent": 0.15288627605858493
+      "rate_jpy": 23.6754921928038,
+      "previous_rate_jpy": 23.628755044089075,
+      "change_percent": 0.19779776220761064
     },
     {
       "code": "TWD",
-      "rate_jpy": 4.845085961202537,
-      "previous_rate_jpy": 4.840183406984085,
-      "change_percent": 0.10128860429912429
+      "rate_jpy": 4.859512515954987,
+      "previous_rate_jpy": 4.845085961202537,
+      "change_percent": 0.2977564251278826
     },
     {
       "code": "TZS",
-      "rate_jpy": 0.05954866080228834,
-      "previous_rate_jpy": 0.05943050340196371,
-      "change_percent": 0.19881608527773476
+      "rate_jpy": 0.05984043465906361,
+      "previous_rate_jpy": 0.05954866080228834,
+      "change_percent": 0.48997551388099675
     },
     {
       "code": "UAH",
-      "rate_jpy": 3.537013459809716,
-      "previous_rate_jpy": 3.5420195650940567,
-      "change_percent": -0.14133477222076582
+      "rate_jpy": 3.5402057083456846,
+      "previous_rate_jpy": 3.537013459809716,
+      "change_percent": 0.09025265445668652
     },
     {
       "code": "UGX",
-      "rate_jpy": 0.03695824956753471,
-      "previous_rate_jpy": 0.03693632018661495,
-      "change_percent": 0.05937077870499857
+      "rate_jpy": 0.037017458942613074,
+      "previous_rate_jpy": 0.03695824956753471,
+      "change_percent": 0.16020611303618973
     },
     {
       "code": "USD",
-      "rate_jpy": 159.63833302735452,
-      "previous_rate_jpy": 159.54184539563752,
-      "change_percent": 0.06047794638310924
+      "rate_jpy": 159.86980837993949,
+      "previous_rate_jpy": 159.63833302735452,
+      "change_percent": 0.14499985573346053
     },
     {
       "code": "UYU",
-      "rate_jpy": 3.9250779779449934,
-      "previous_rate_jpy": 3.9204560745651413,
-      "change_percent": 0.1178919822578215
+      "rate_jpy": 3.9296153317422866,
+      "previous_rate_jpy": 3.9250779779449934,
+      "change_percent": 0.11559907402575534
     },
     {
       "code": "UZS",
-      "rate_jpy": 0.013295769910015978,
-      "previous_rate_jpy": 0.013292444422815465,
-      "change_percent": 0.02501787552938593
+      "rate_jpy": 0.013295807897421665,
+      "previous_rate_jpy": 0.013295769910015978,
+      "change_percent": 0.0002857104623758438
     },
     {
       "code": "VES",
-      "rate_jpy": 0.17213819873424824,
-      "previous_rate_jpy": 0.17244013794027302,
-      "change_percent": -0.1750979845129574
+      "rate_jpy": 0.1721175662574157,
+      "previous_rate_jpy": 0.17213819873424824,
+      "change_percent": -0.011985995545585626
     },
     {
       "code": "VND",
-      "rate_jpy": 0.006176658616280722,
-      "previous_rate_jpy": 0.006174849876368774,
-      "change_percent": 0.029292046740595233
+      "rate_jpy": 0.006172607879924953,
+      "previous_rate_jpy": 0.006176658616280722,
+      "change_percent": -0.06558135405267734
     },
     {
       "code": "VUV",
-      "rate_jpy": 1.3157058556513843,
-      "previous_rate_jpy": 1.313768224860965,
-      "change_percent": 0.1474865013289819
+      "rate_jpy": 1.3160993282511888,
+      "previous_rate_jpy": 1.3157058556513843,
+      "change_percent": 0.029905818091057128
     },
     {
       "code": "WST",
-      "rate_jpy": 56.84633739744386,
-      "previous_rate_jpy": 56.80998342595301,
-      "change_percent": 0.06399222337080662
+      "rate_jpy": 56.77955063497232,
+      "previous_rate_jpy": 56.84633739744386,
+      "change_percent": -0.11748648291023804
     },
     {
       "code": "XAF",
-      "rate_jpy": 0.2651240858775804,
-      "previous_rate_jpy": 0.2664961270327171,
-      "change_percent": -0.5148446885189554
+      "rate_jpy": 0.26582535135687246,
+      "previous_rate_jpy": 0.2651240858775804,
+      "change_percent": 0.2645046288309929
     },
     {
       "code": "XCD",
-      "rate_jpy": 59.124906507105464,
-      "previous_rate_jpy": 59.08937263385614,
-      "change_percent": 0.06013581066347003
+      "rate_jpy": 59.2108390777276,
+      "previous_rate_jpy": 59.124906507105464,
+      "change_percent": 0.14534072981884036
     },
     {
       "code": "XCG",
-      "rate_jpy": 89.18461538461538,
-      "previous_rate_jpy": 89.12965889970937,
-      "change_percent": 0.061659032003985245
+      "rate_jpy": 89.31059209178447,
+      "previous_rate_jpy": 89.18461538461538,
+      "change_percent": 0.14125385485579922
     },
     {
       "code": "XDR",
-      "rate_jpy": 214.0665254409406,
-      "previous_rate_jpy": null,
-      "change_percent": null
+      "rate_jpy": 214.40472165011838,
+      "previous_rate_jpy": 214.0665254409406,
+      "change_percent": 0.1579864990479665
     },
     {
       "code": "XOF",
-      "rate_jpy": 0.2651240858775804,
-      "previous_rate_jpy": 0.2664961270327171,
-      "change_percent": -0.5148446885189554
+      "rate_jpy": 0.26582535135687246,
+      "previous_rate_jpy": 0.2651240858775804,
+      "change_percent": 0.2645046288309929
     },
     {
       "code": "XPF",
-      "rate_jpy": 1.4573663159076757,
-      "previous_rate_jpy": 1.4649083185775449,
-      "change_percent": -0.5148446885189776
+      "rate_jpy": 1.4612211172722755,
+      "previous_rate_jpy": 1.4573663159076757,
+      "change_percent": 0.2645046288310135
     },
     {
       "code": "YER",
-      "rate_jpy": 0.6752999650526152,
-      "previous_rate_jpy": 0.6748639153765974,
-      "change_percent": 0.06461297842165942
+      "rate_jpy": 0.6759313098422297,
+      "previous_rate_jpy": 0.6752999650526152,
+      "change_percent": 0.09349101470266957
     },
     {
       "code": "ZAR",
-      "rate_jpy": 9.147813645712242,
-      "previous_rate_jpy": 9.202996593822553,
-      "change_percent": -0.5996193473259755
+      "rate_jpy": 9.219243194086827,
+      "previous_rate_jpy": 9.147813645712242,
+      "change_percent": 0.7808373797389878
     },
     {
       "code": "ZMW",
-      "rate_jpy": 7.589219476858356,
-      "previous_rate_jpy": 7.6180556766085035,
-      "change_percent": -0.378524402738217
+      "rate_jpy": 7.610156768269264,
+      "previous_rate_jpy": 7.589219476858356,
+      "change_percent": 0.27588201230378784
     },
     {
       "code": "ZWG",
-      "rate_jpy": 6.049274928779884,
-      "previous_rate_jpy": 6.0477007597248935,
-      "change_percent": 0.026029215358562174
+      "rate_jpy": 6.012634221360938,
+      "previous_rate_jpy": 6.049274928779884,
+      "change_percent": -0.6057041190940906
     }
   ]
 }
