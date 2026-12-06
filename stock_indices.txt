@@ -2,4 +2,4 @@
 <color=#77CCFF>日経平均</color>  <color=#FFFFFF>59,944.73</color>  <color=#FF7777>-2.70%</color>  <color=#BBBBBB>12/04</color>
 <color=#77CCFF>NYダウ</color>  <color=#FFFFFF>50,760.79</color>  <color=#FF7777>-0.77%</color>  <color=#BBBBBB>12/04</color>
 <color=#77CCFF>KOSPI</color>  <color=#FFFFFF>5,241.55</color>  <color=#FF7777>-5.01%</color>  <color=#BBBBBB>12/04</color>
-取得: 2026-12-05 12:42 JST | 日次終値
+取得: 2026-12-06 12:21 JST | 日次終値
