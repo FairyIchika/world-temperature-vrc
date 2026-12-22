@@ -1,5 +1,5 @@
 世界の株式市場
-<color=#77CCFF>日経平均</color>  <color=#FFFFFF>60,482.35</color>  <color=#75DE8B>+1.20%</color>  <color=#BBBBBB>12/18</color>
-<color=#77CCFF>NYダウ</color>  <color=#FFFFFF>49,574.63</color>  <color=#75DE8B>+1.23%</color>  <color=#BBBBBB>12/18</color>
-<color=#77CCFF>KOSPI</color>  <color=#FFFFFF>5,150.48</color>  <color=#FF7777>-0.06%</color>  <color=#BBBBBB>12/18</color>
-取得: 2026-12-21 10:24 JST | 日次終値
+<color=#77CCFF>日経平均</color>  <color=#FFFFFF>61,438.76</color>  <color=#75DE8B>+1.58%</color>  <color=#BBBBBB>12/21</color>
+<color=#77CCFF>NYダウ</color>  <color=#FFFFFF>49,799.83</color>  <color=#75DE8B>+0.45%</color>  <color=#BBBBBB>12/21</color>
+<color=#77CCFF>KOSPI</color>  <color=#FFFFFF>5,290.34</color>  <color=#75DE8B>+2.72%</color>  <color=#BBBBBB>12/21</color>
+取得: 2026-12-22 12:24 JST | 日次終値
