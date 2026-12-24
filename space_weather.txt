@@ -2,4 +2,4 @@
 Kp指数: <color=#FFFFFF>4.67</color>
 状態: <color=#FFDD66>やや活発</color>
 太陽活動: <color=#66FF66>通常 (R0)</color>
-観測: <color=#FFFFFF>2026-12-24 06:00 UTC</color>
+観測: <color=#FFFFFF>2026-12-24 12:00 UTC</color>
